@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-11-30.1",
+  "date": "2026-11-30",
+  "title": "No more \"storage nearly full\" pop-up on large stores",
+  "items": [
+   "Stores with thousands of products and orders no longer show the \"Device storage is nearly full\" message every time the device saves. Large data is kept safely in the device's backup storage and in the cloud. The message now only appears if the device truly cannot save its data."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-11-27.1",
   "date": "2026-11-27",
   "title": "New branches now get the item-by-item sync lock",
