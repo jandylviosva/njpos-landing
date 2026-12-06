@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-12-06.1",
+  "date": "2026-12-06",
+  "title": "Colours can no longer turn white",
+  "items": [
+   "If a store's saved appearance loses its colours, the app now uses the default colours instead of turning the whole screen white, and a device no longer uploads or accepts an appearance without colours. Open Settings > Appearance to set your own colours again if you want them."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-11-30.1",
   "date": "2026-11-30",
   "title": "No more \"storage nearly full\" pop-up on large stores",
