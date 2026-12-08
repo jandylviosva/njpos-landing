@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-12-08.1",
+  "date": "2026-12-08",
+  "title": "Device renames show everywhere",
+  "items": [
+   "When you rename a device, the new name now shows right away on the Dashboard (Shift In Progress and Recent Shifts), in Reports and shift printouts, and in the Current Cash page, including for shifts that were started before the rename. A device that was removed keeps the name it had."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-12-06.1",
   "date": "2026-12-06",
   "title": "Colours can no longer turn white",
