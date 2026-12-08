@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-12-08.3",
+  "date": "2026-12-08",
+  "title": "Renamed devices also show in the Logs",
+  "items": [
+   "In Reports > Logs (and the printed log), login, logout and shift lines now show a device's current name instead of the name it had when the line was written."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-12-08.2",
   "date": "2026-12-08",
   "title": "A finished shift can no longer come back as ongoing",
