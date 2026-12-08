@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-12-09.2",
+  "date": "2026-12-09",
+  "title": "Sign-in lines in the Logs name the person",
+  "items": [
+   "In Reports > Logs, a sign-in line now shows who signed in (for example rhea) instead of \"System\". Earlier sign-in lines also show the person's name."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-12-09.1",
   "date": "2026-12-09",
   "title": "Order count on the Orders page",
