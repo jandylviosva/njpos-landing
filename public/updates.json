@@ -1,5 +1,14 @@
 [
  {
+  "build": "2026-12-09.1",
+  "date": "2026-12-09",
+  "title": "Order count on the Orders page",
+  "items": [
+   "The Orders page now shows how many orders match the status, date range and search you picked (for example \"42 orders\" for Today), so you can check a day's count at a glance."
+  ],
+  "app": "pos"
+ },
+ {
   "build": "2026-12-08.3",
   "date": "2026-12-08",
   "title": "Renamed devices also show in the Logs",
