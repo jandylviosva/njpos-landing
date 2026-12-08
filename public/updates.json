@@ -4,7 +4,7 @@
   "date": "2026-12-08",
   "title": "A finished shift can no longer come back as ongoing",
   "items": [
-   "In a store where the owner also watches from another device, a shift that was already ended could be put back on the list of open shifts. The next login then asked to continue it, and the day's sales were counted in the old shift. An ended shift is now never put back, and a leftover entry is removed automatically, so the next login starts a new shift."
+   "In a store where the owner also watches from another device, a shift that was already ended could be put back on the list of open shifts. The next login then asked to continue it, and the day's sales were counted in the old shift. A device now only saves its own open shift, an ended shift is never put back, and a leftover entry is removed automatically, so the next login starts a new shift."
   ],
   "app": "pos"
  },
